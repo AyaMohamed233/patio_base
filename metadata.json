@@ -1,0 +1,10 @@
+{
+  "name": "Patio Voice Assistant",
+  "description": "A smart voice assistant for Patio Architects powered by Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
